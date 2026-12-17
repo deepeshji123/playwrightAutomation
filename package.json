@@ -18,7 +18,8 @@
   "homepage": "https://github.com/deepeshji123/playwrightAutomation#readme",
   "devDependencies": {
     "@playwright/test": "^1.65.1",
-    "@types/node": "^26.6.11"
+    "@types/node": "^26.6.11",
+    "allure-playwright": "^3.16.0"
   },
   "dependencies": {
     "exceljs": "^4.4.0"
